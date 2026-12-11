@@ -18,8 +18,6 @@ view during meetings without opening another window.
   Recent macOS versions don't always respect this, so test it before relying on it.
 - **Works without a notch.** On other displays it appears as a small black tab at the top centre.
 
-<img width="538" height="318" alt="image" src="https://github.com/user-attachments/assets/563f5014-6a3a-4f81-a8c0-5fbf5fa005a6" />
-
 
 ## Requirements
 
