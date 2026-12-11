@@ -63,6 +63,4 @@ cursor position. When the cursor rests on the notch, the SwiftUI view animates o
 starts accepting input. When the cursor leaves, the panel collapses and hands keyboard focus back.
 Everything is in [`NotchNote.swift`](NotchNote.swift), about 300 lines of Swift with no dependencies.
 
-## License
 
-MIT
